@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+venv/
+# GrievAI local state
+grievai.db
+grievai.db-*
+.env
+.venv/
+__pycache__/
+*.py[cod]
