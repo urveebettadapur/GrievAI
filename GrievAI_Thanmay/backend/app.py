@@ -218,3 +218,4 @@ def recurrence():
 
 init()
 app.mount("/",StaticFiles(directory=ROOT/"frontend",html=True),name="frontend")
+#to run the code :python -m uvicorn backend.app:app --reload
